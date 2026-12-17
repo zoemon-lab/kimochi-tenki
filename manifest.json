@@ -1,0 +1,27 @@
+{
+  "name": "キモチテンキ｜朝の気分チェック",
+  "short_name": "キモチテンキ",
+  "description": "教室の入口などに置いた1台の端末で、子どもが自分の名前をタップ→今日の気分を5つの天気（はれ・はれときどきくもり・くもり・あめ・かみなり）からえらぶ→理由（ねむい・体のちょうし・友だち・家のこと・勉強・楽しみがある…）をえらぶ（とばしてもよ",
+  "id": "/kimochi-tenki/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0ea5e9",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
